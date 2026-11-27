@@ -1,0 +1,138 @@
+/* Colors and fonts */
+body {
+color: #575F7D;
+background-color: #F7F9FC;
+font-size: 16px;
+font-family: Helvetica;
+font-weight: lighter;}
+
+h1, h2, h3 {
+	font-family: Impact;
+	color: #6A040F; 
+}
+
+h1 {
+	text-align: center;
+	margin: 60px 0 20px;
+	font-size: 48px;
+}
+
+h2 {
+	font-size: 20px;
+}
+
+h3 {
+	font-size: 20px;
+}
+
+a {
+	text-decoration: none;
+	color: #2B2D42;
+	font-weight: 400;
+}
+
+a:hover {
+	color: #8B1E1E;
+}
+#PB {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card {
+	background: white;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+.card #PB {
+  float: right;
+  margin: 0 0 20px 30px;
+  border-radius: 50%;
+}
+
+.card::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+#Fencingprofile {
+	text-align: center;
+	font-weight: bolder;
+}
+
+.btn {
+  display: inline-block;
+  background: #8B1E1E;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.btn i {
+  margin-left: 8px;
+  transition: transform 0.2s ease;
+}
+
+.btn:hover {
+  background: #A82626;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(139, 30, 30, 0.3);
+}
+
+.btn:hover i {
+  transform: translateX(-4px);
+}
+
+.socials {
+  display: flex;
+  justify-content: space-evenly;
+  list-style: none;
+  padding: 0;
+  margin-top: 30px;
+}
+
+.socials a {
+  font-size: 18px;
+}
+
+.socials i {
+  font-size: 24px;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+.card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+@media (max-width: 760px) {
+	.container {width: 600px}
+}
+
+@media (max-width: 500px) {
+	.container {width: 400px}
+}
